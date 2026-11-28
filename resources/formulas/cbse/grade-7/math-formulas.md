@@ -287,3 +287,5 @@ When a transversal cuts two parallel lines:
 - P(certain event) = 1
 - P(impossible event) = 0
 - P(E) + P(not E) = 1
+
+[Hindi practice: six counters and three colours](probability-counters-hi.md)
